@@ -1,0 +1,15 @@
+.gitignore
+node_modules/
+.env
+.env.local
+.DS_Store
+logs/
+/dist
+/.next
+/out
+/build
+.vscode/
+.idea/
+*.log
+coverage/
+.turbo/
